@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "ray_version": "2.10.0",
+  "cases": [
+    {
+      "id": "ray-01",
+      "partition": "development",
+      "label": "temporary_queue",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=1",
+        "L2": "submit group=ray-01-a cpu=2 caller_group=none",
+        "L3": "state group=ray-01-a state=PENDING",
+        "L4": "reservation group=ray-01-b cpu=7 state=CREATED"
+      }
+    },
+    {
+      "id": "ray-02",
+      "partition": "development",
+      "label": "healthy",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=8",
+        "L2": "submit group=ray-02-a cpu=2 caller_group=none",
+        "L3": "state group=ray-02-a state=CREATED"
+      }
+    },
+    {
+      "id": "ray-03",
+      "partition": "development",
+      "label": "capacity_shortfall",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=8",
+        "L2": "submit group=ray-03-a cpu=10 caller_group=none",
+        "L3": "state group=ray-03-a state=PENDING"
+      }
+    },
+    {
+      "id": "ray-04",
+      "partition": "development",
+      "label": "nested_reservation",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=1",
+        "L2": "submit group=ray-04-a cpu=2 caller_group=ray-04-b",
+        "L3": "state group=ray-04-a state=PENDING",
+        "L4": "reservation group=ray-04-b cpu=7 state=CREATED"
+      }
+    },
+    {
+      "id": "ray-05",
+      "partition": "evaluation",
+      "label": "temporary_queue",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=0",
+        "L2": "submit group=ray-05-a cpu=3 caller_group=none",
+        "L3": "state group=ray-05-a state=PENDING",
+        "L4": "reservation group=ray-05-b cpu=8 state=CREATED"
+      }
+    },
+    {
+      "id": "ray-06",
+      "partition": "evaluation",
+      "label": "healthy",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=8",
+        "L2": "submit group=ray-06-a cpu=3 caller_group=none",
+        "L3": "state group=ray-06-a state=CREATED"
+      }
+    },
+    {
+      "id": "ray-07",
+      "partition": "evaluation",
+      "label": "capacity_shortfall",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=8",
+        "L2": "submit group=ray-07-a cpu=11 caller_group=none",
+        "L3": "state group=ray-07-a state=PENDING"
+      }
+    },
+    {
+      "id": "ray-08",
+      "partition": "evaluation",
+      "label": "nested_reservation",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=0",
+        "L2": "submit group=ray-08-a cpu=3 caller_group=ray-08-b",
+        "L3": "state group=ray-08-a state=PENDING",
+        "L4": "reservation group=ray-08-b cpu=8 state=CREATED"
+      }
+    },
+    {
+      "id": "ray-09",
+      "partition": "evaluation",
+      "label": "temporary_queue",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=1",
+        "L2": "submit group=ray-09-a cpu=4 caller_group=none",
+        "L3": "state group=ray-09-a state=PENDING",
+        "L4": "reservation group=ray-09-b cpu=7 state=CREATED"
+      }
+    },
+    {
+      "id": "ray-10",
+      "partition": "evaluation",
+      "label": "healthy",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=8",
+        "L2": "submit group=ray-10-a cpu=4 caller_group=none",
+        "L3": "state group=ray-10-a state=CREATED"
+      }
+    },
+    {
+      "id": "ray-11",
+      "partition": "evaluation",
+      "label": "capacity_shortfall",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=8",
+        "L2": "submit group=ray-11-a cpu=12 caller_group=none",
+        "L3": "state group=ray-11-a state=PENDING"
+      }
+    },
+    {
+      "id": "ray-12",
+      "partition": "evaluation",
+      "label": "nested_reservation",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=1",
+        "L2": "submit group=ray-12-a cpu=4 caller_group=ray-12-b",
+        "L3": "state group=ray-12-a state=PENDING",
+        "L4": "reservation group=ray-12-b cpu=7 state=CREATED"
+      }
+    },
+    {
+      "id": "ray-13",
+      "partition": "evaluation",
+      "label": "temporary_queue",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=0",
+        "L2": "submit group=ray-13-a cpu=5 caller_group=none",
+        "L3": "state group=ray-13-a state=PENDING",
+        "L4": "reservation group=ray-13-b cpu=8 state=CREATED"
+      }
+    },
+    {
+      "id": "ray-14",
+      "partition": "evaluation",
+      "label": "healthy",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=8",
+        "L2": "submit group=ray-14-a cpu=5 caller_group=none",
+        "L3": "state group=ray-14-a state=CREATED"
+      }
+    },
+    {
+      "id": "ray-15",
+      "partition": "evaluation",
+      "label": "capacity_shortfall",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=8",
+        "L2": "submit group=ray-15-a cpu=13 caller_group=none",
+        "L3": "state group=ray-15-a state=PENDING"
+      }
+    },
+    {
+      "id": "ray-16",
+      "partition": "evaluation",
+      "label": "nested_reservation",
+      "lines": {
+        "L1": "cluster active_nodes=1 cpu_total=8 cpu_free=0",
+        "L2": "submit group=ray-16-a cpu=5 caller_group=ray-16-b",
+        "L3": "state group=ray-16-a state=PENDING",
+        "L4": "reservation group=ray-16-b cpu=8 state=CREATED"
+      }
+    }
+  ]
+}

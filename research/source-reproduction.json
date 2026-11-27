@@ -1,0 +1,23 @@
+{
+  "ray_version": "2.10.0",
+  "reproduces": true,
+  "wait_time_seconds": 93.0,
+  "polls": 30,
+  "cluster_cpus": 4,
+  "child_pg": {
+    "name": "child_47439",
+    "requested": {
+      "CPU": 3
+    },
+    "state": "PENDING",
+    "ever_pending": true
+  },
+  "accounting": {
+    "total": 4.0,
+    "reserved": 4.0,
+    "in_use": 1.0,
+    "stranded": 3.0,
+    "free_outside_pgs": 0.0,
+    "matches_simulator_4_4_1_3": true
+  }
+}

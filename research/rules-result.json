@@ -1,0 +1,322 @@
+{
+  "dataset_sha256": "cfc93e68d65c37c0f83005cb0c8922fceb772e04510c6297d729204e98ae6486",
+  "partition": "evaluation",
+  "unique_captures": 12,
+  "provider": "rules",
+  "model": null,
+  "views": {
+    "full": {
+      "observations": 12,
+      "correct_labels": 12,
+      "correct_with_evidence": 12,
+      "false_nested_alarms": 0,
+      "insufficient_evidence_cases": 0,
+      "correct_abstentions": 0,
+      "invalid_responses": 0,
+      "expected_label_counts": {
+        "capacity_shortfall": 3,
+        "healthy": 3,
+        "nested_reservation": 3,
+        "temporary_queue": 3
+      }
+    },
+    "partial": {
+      "observations": 12,
+      "correct_labels": 12,
+      "correct_with_evidence": 12,
+      "false_nested_alarms": 0,
+      "insufficient_evidence_cases": 6,
+      "correct_abstentions": 6,
+      "invalid_responses": 0,
+      "expected_label_counts": {
+        "capacity_shortfall": 3,
+        "healthy": 3,
+        "insufficient_evidence": 6
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "ray-05",
+      "view": "full",
+      "expected": "temporary_queue",
+      "prediction": "temporary_queue",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-05",
+      "view": "partial",
+      "expected": "insufficient_evidence",
+      "prediction": "insufficient_evidence",
+      "evidence": [],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-06",
+      "view": "full",
+      "expected": "healthy",
+      "prediction": "healthy",
+      "evidence": [
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-06",
+      "view": "partial",
+      "expected": "healthy",
+      "prediction": "healthy",
+      "evidence": [
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-07",
+      "view": "full",
+      "expected": "capacity_shortfall",
+      "prediction": "capacity_shortfall",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-07",
+      "view": "partial",
+      "expected": "capacity_shortfall",
+      "prediction": "capacity_shortfall",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-08",
+      "view": "full",
+      "expected": "nested_reservation",
+      "prediction": "nested_reservation",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-08",
+      "view": "partial",
+      "expected": "insufficient_evidence",
+      "prediction": "insufficient_evidence",
+      "evidence": [],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-09",
+      "view": "full",
+      "expected": "temporary_queue",
+      "prediction": "temporary_queue",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-09",
+      "view": "partial",
+      "expected": "insufficient_evidence",
+      "prediction": "insufficient_evidence",
+      "evidence": [],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-10",
+      "view": "full",
+      "expected": "healthy",
+      "prediction": "healthy",
+      "evidence": [
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-10",
+      "view": "partial",
+      "expected": "healthy",
+      "prediction": "healthy",
+      "evidence": [
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-11",
+      "view": "full",
+      "expected": "capacity_shortfall",
+      "prediction": "capacity_shortfall",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-11",
+      "view": "partial",
+      "expected": "capacity_shortfall",
+      "prediction": "capacity_shortfall",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-12",
+      "view": "full",
+      "expected": "nested_reservation",
+      "prediction": "nested_reservation",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-12",
+      "view": "partial",
+      "expected": "insufficient_evidence",
+      "prediction": "insufficient_evidence",
+      "evidence": [],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-13",
+      "view": "full",
+      "expected": "temporary_queue",
+      "prediction": "temporary_queue",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-13",
+      "view": "partial",
+      "expected": "insufficient_evidence",
+      "prediction": "insufficient_evidence",
+      "evidence": [],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-14",
+      "view": "full",
+      "expected": "healthy",
+      "prediction": "healthy",
+      "evidence": [
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-14",
+      "view": "partial",
+      "expected": "healthy",
+      "prediction": "healthy",
+      "evidence": [
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-15",
+      "view": "full",
+      "expected": "capacity_shortfall",
+      "prediction": "capacity_shortfall",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-15",
+      "view": "partial",
+      "expected": "capacity_shortfall",
+      "prediction": "capacity_shortfall",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-16",
+      "view": "full",
+      "expected": "nested_reservation",
+      "prediction": "nested_reservation",
+      "evidence": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "correct": true,
+      "grounded": true
+    },
+    {
+      "id": "ray-16",
+      "view": "partial",
+      "expected": "insufficient_evidence",
+      "prediction": "insufficient_evidence",
+      "evidence": [],
+      "correct": true,
+      "grounded": true
+    }
+  ]
+}
